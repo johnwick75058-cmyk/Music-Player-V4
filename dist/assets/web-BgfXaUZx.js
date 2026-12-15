@@ -1,0 +1,1 @@
+import{r as e}from"./index-BYHezWK8.js";var t=class extends e{async getCurrentIcon(){throw this.unimplemented(`Not implemented on web.`)}async isAvailable(){return{isAvailable:!1,available:!1}}async resetIcon(e){throw this.unimplemented(`Not implemented on web.`)}async setIcon(e){throw this.unimplemented(`Not implemented on web.`)}};export{t as AppIconWeb};
